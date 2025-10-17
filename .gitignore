@@ -1,0 +1,46 @@
+Byte-compiled / optimized / DLL files
+
+pycache/
+*.py[cod]
+*$py.class
+
+Virtual environment
+
+venv/
+.venv/
+
+Distribution / packaging
+
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+Large data files and models (important!)
+
+These should not be in version control.
+
+Add instructions to your README on how to generate them.
+
+data/
+models/
+results/
+
+IDE and OS files
+
+.idea/
+.vscode/
+*.DS_Store
